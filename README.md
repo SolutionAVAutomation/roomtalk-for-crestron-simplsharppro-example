@@ -37,11 +37,11 @@ Program console commands answer for slot 1 unless you name the slot, so in slot 
 Then point a client at the processor. For Claude Code:
 
 ```
-claude mcp add crestron --env CRESTRON_HOST=<processor-ip> --env CRESTRON_KEY=<secure-key> -- npx -y mcp-for-crestron
+claude mcp add crestron --env CRESTRON_HOST=<processor-ip> --env CRESTRON_KEY=<secure-key> -- npx -y roomtalk-for-crestron
 ```
 
 The Claude Desktop extension and other MCP apps are on the
-[product page](https://solutionav.com.au/mcp-for-crestron/). If you write SIMPL# Pro with an AI
+[product page](https://solutionav.com.au/roomtalk-for-crestron/). If you write SIMPL# Pro with an AI
 coding assistant, connecting it to your test processor this way lets it press buttons, set levels
 and read feedback on the program it is writing.
 
