@@ -13,7 +13,8 @@ program the write handlers drive your devices and the feedback comes from their 
 
 `RoomTalkExample/ControlSystem.cs` shows the three ways in:
 
-- `MCPServerConfig`: the server's security mode (here mode 2, a secure key over TLS)
+- `RoomTalkCore` and `RoomTalkMCP`: what the Core and RoomTalk MCP modules do. `McpType` picks how AI apps get in:
+  1 for the LAN (port 50794, the secure key over TLS) or 3 for RoomTalk cloud
 - `MCPDigitals`, `MCPAnalogs`, `MCPSerials`: banks of channels, the same shape the SIMPL modules use
 - `MCPManager.Registry`: a device registered directly with read and write callbacks
 
@@ -47,6 +48,15 @@ and read feedback on the program it is writing.
 
 The assistant needs a per-processor licence to control anything. Free one-week trials start from
 the chat; the Crestron program runs normally without one.
+
+## RoomTalk cloud
+
+Set `McpType = 3` and the program opens no port. The processor connects out to RoomTalk cloud
+(cloud.roomtalk.com.au, or your own RoomTalk server with `roomtalk cloud host <name>` on the console), and
+AI apps such as Microsoft Copilot, ChatGPT and Claude reach it from anywhere. People sign in with the
+RoomTalk code, which `roomtalkkey` prints (a SIMPL program shows it on RoomTalk MCP's Key$). `roomtalk cloud
+newcode` makes a new code and signs every app out. Add it to an app as a custom MCP server or connector at
+`https://cloud.roomtalk.com.au/mcp`; the guides on the product page cover Copilot and ChatGPT step by step.
 
 ## Things to know
 
