@@ -54,7 +54,9 @@ the chat; the Crestron program runs normally without one.
 Set `McpType = 3` and the program opens no port. The processor connects out to RoomTalk cloud
 (cloud.roomtalk.com.au, or your own RoomTalk server with `roomtalk cloud host <name>` on the console), and
 AI apps such as Microsoft Copilot, ChatGPT and Claude reach it from anywhere. People sign in with the
-RoomTalk code, which `roomtalkkey` prints (a SIMPL program shows it on RoomTalk MCP's Key$). `roomtalk cloud
+RoomTalk code, which `roomtalkkey` prints (a SIMPL program shows it on RoomTalk MCP's Key$). On a 4-Series
+processor, console commands from a SIMPL# Pro program carry the slot number: `roomtalkkey:2` and
+`roomtalk:2 cloud` for a program in slot 2. `roomtalk cloud
 newcode` makes a new code and signs every app out. Add it to an app as a custom MCP server or connector at
 `https://cloud.roomtalk.com.au/mcp`; the guides on the product page cover Copilot and ChatGPT step by step.
 
