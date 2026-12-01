@@ -51,7 +51,7 @@ the chat; the Crestron program runs normally without one.
 ## Things to know
 
 - One server per processor. It listens on port 50794, so only one program on a processor can use
-  MCP for Crestron. Don't load the SIMPL modules in another slot alongside it.
+  RoomTalk. Don't load the SIMPL modules in another slot alongside it.
 - The licence, the secure key, presets and schedules belong to the processor, not the program slot.
   A licensed processor stays licensed when you move from a SIMPL program to a SIMPL# Pro one, and
   saved presets and schedules come with it. They refer to device ids, so keep the same room and
@@ -63,7 +63,7 @@ the chat; the Crestron program runs normally without one.
 - Device ids follow the SIMPL modules: `<Room>_d1`, `<Room>_a1`, `<Room>_s1`, with the category
   added when it isn't "Controls".
 
-More: the [SIMPL# Pro guide](https://solutionav.com.au/mcp-for-crestron/simplsharp-pro.html) and
+More: the [SIMPL# Pro guide](https://solutionav.com.au/roomtalk-for-crestron/simplsharp-pro.html) and
 the modules help inside the free modules download.
 
 ## Licence
@@ -71,5 +71,5 @@ the modules help inside the free modules download.
 The example code is MIT licensed (see `LICENSE`). The RoomTalk for Crestron library is proprietary and
 licensed separately, per processor.
 
-Crestron is a registered trademark of Crestron Electronics, Inc. MCP for Crestron is a product of
+Crestron is a registered trademark of Crestron Electronics, Inc. RoomTalk for Crestron is a product of
 Solution AV Automation, not affiliated with or endorsed by Crestron.
