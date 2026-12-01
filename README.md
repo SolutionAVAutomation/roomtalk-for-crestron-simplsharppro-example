@@ -11,7 +11,7 @@ It simulates a small "Study" (a display, three lighting and blind levels, a sour
 temperature sensor), so it runs on any 4-Series processor with nothing connected. In a real
 program the write handlers drive your devices and the feedback comes from their state.
 
-`MCPForCrestronExample/ControlSystem.cs` shows the three ways in:
+`RoomTalkExample/ControlSystem.cs` shows the three ways in:
 
 - `MCPServerConfig`: the server's security mode (here mode 2, a secure key over TLS)
 - `MCPDigitals`, `MCPAnalogs`, `MCPSerials`: banks of channels, the same shape the SIMPL modules use
@@ -19,9 +19,9 @@ program the write handlers drive your devices and the feedback comes from their 
 
 ## Build
 
-Open `MCPForCrestronExample/MCPForCrestronExample.csproj` in Visual Studio 2019 or later and build
+Open `RoomTalkExample/RoomTalkExample.csproj` in Visual Studio 2019 or later and build
 Release. NuGet restores `RoomTalkForCrestron` and Crestron's `Crestron.SimplSharp.SDK.Program`. The build
-writes `bin/Release/MCPForCrestronExample.cpz`.
+writes `bin/Release/RoomTalkExample.cpz`.
 
 ## Load
 

@@ -1,8 +1,8 @@
-// MCP for Crestron SIMPL# Pro example - Copyright (c) 2026 Solution AV Automation Pty Ltd.
-// Example code under the MIT licence (see LICENSE). The MCP for Crestron library it uses, the
-// MCPForCrestron NuGet package, is licensed separately, per processor.
+// RoomTalk for Crestron SIMPL# Pro example - Copyright (c) 2026 Solution AV Automation Pty Ltd.
+// Example code under the MIT licence (see LICENSE). The RoomTalk for Crestron library it uses, the
+// RoomTalkForCrestron NuGet package (namespace MCPForCrestron), is licensed separately, per processor.
 //
-// MCP for Crestron in a SIMPL# Pro program.
+// RoomTalk for Crestron in a SIMPL# Pro program.
 //
 // The SIMPL+ modules are thin wrappers around MCPForCrestron.dll, and everything they call is
 // public, so a SIMPL# Pro program uses the same classes directly:
@@ -26,7 +26,7 @@ using Crestron.SimplSharpPro;
 using Crestron.SimplSharpPro.CrestronThread;
 using MCPForCrestron;
 
-namespace MCPForCrestronExample
+namespace RoomTalkExample
 {
     public class ControlSystem : CrestronControlSystem
     {
@@ -70,7 +70,7 @@ namespace MCPForCrestronExample
                 // The key is what the client needs. A SIMPL program shows it on the Server Config
                 // module's Key$ output; here an admin-only console command prints it.
                 CrestronConsole.AddNewConsoleCommand(KeyCommand, "mcpkey",
-                    "Show the MCP for Crestron secure key", ConsoleAccessLevelEnum.AccessAdministrator);
+                    "Show the RoomTalk secure key", ConsoleAccessLevelEnum.AccessAdministrator);
 
                 // 2. Banks. Channel ids follow the SIMPL modules: Study_d1, Study_a1, Study_s1.
                 //    RegisterAt(index, location, category, label, hasFeedback, hasControl)

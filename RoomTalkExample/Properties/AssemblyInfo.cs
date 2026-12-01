@@ -1,10 +1,10 @@
 using System.Reflection;
 using System.Runtime.InteropServices;
 
-[assembly: AssemblyTitle("MCP for Crestron SIMPL# Pro example")]
-[assembly: AssemblyDescription("Example SIMPL# Pro program using the MCP for Crestron library")]
+[assembly: AssemblyTitle("RoomTalk for Crestron SIMPL# Pro example")]
+[assembly: AssemblyDescription("Example SIMPL# Pro program using the RoomTalk for Crestron library")]
 [assembly: AssemblyCompany("Solution AV Automation Pty Ltd")]
-[assembly: AssemblyProduct("MCP for Crestron")]
+[assembly: AssemblyProduct("RoomTalk for Crestron")]
 [assembly: AssemblyCopyright("Copyright (c) 2026 Solution AV Automation Pty Ltd.")]
 [assembly: AssemblyTrademark("Crestron is a registered trademark of Crestron Electronics, Inc.")]
 [assembly: ComVisible(false)]
